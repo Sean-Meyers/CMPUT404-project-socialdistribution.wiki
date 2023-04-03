@@ -1,3 +1,1 @@
-...Coming eventually...
-
-TODO
+API Documentation on Swagger: http://sd16-api.herokuapp.com/swagger/
